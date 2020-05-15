@@ -5,3 +5,5 @@ here is the Intro for button
 ```typescript
 //some code example there
 ```
+## related file
+[component directory](https://github.com/FoodIsLifeBGP/banana-rn/tree/master/src/elements/Button)
