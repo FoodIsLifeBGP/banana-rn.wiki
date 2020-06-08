@@ -20,5 +20,6 @@ const [ image, setImage ] = useState({} as ImageInfo);
 	);
 ```
 ## related file
-here to attach a link to the component file on Github, like:
+here to attach a link to the component file on Github, like the example for Button Component:
+
 [component directory](https://github.com/FoodIsLifeBGP/banana-rn/tree/master/src/elements/Button)
